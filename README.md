@@ -1,16 +1,7 @@
 # functional_task_app
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+𝗖𝗿𝗲𝗮𝘁𝗲, 𝗨𝗽𝗱𝗮𝘁𝗲 & 𝗗𝗲𝗹𝗲𝘁𝗲 tasks seamlessly
+📌 𝗧𝗮𝘀𝗸 𝗰𝗮𝘁𝗲𝗴𝗼𝗿𝗶𝘇𝗮𝘁𝗶𝗼𝗻 with priority levels
+💾 𝗦𝗵𝗮𝗿𝗲𝗱 𝗣𝗿𝗲𝗳𝗲𝗿𝗲𝗻𝗰𝗲𝘀 integration for persistent local storage — your data stays even after closing the app
+🔍 𝗙𝗶𝗹𝘁𝗲𝗿 & 𝘀𝗲𝗮𝗿𝗰𝗵 𝘁𝗮𝘀𝗸𝘀 by status or category
+🎨 𝐂𝐥𝐞𝐚𝐧 𝐚𝐧𝐝 𝐢𝐧𝐭𝐮𝐢𝐭𝐢𝐯𝐞 𝐔𝐈 𝐝𝐞𝐬𝐢𝐠𝐧𝐞𝐝 for daily productivity
